@@ -1,0 +1,28 @@
+🧮 Word Counter CLI is a command-line tool built using Node.js.
+This CLI, this CLI, helps count words from any text file efficiently.
+
+You can pass a `.txt` file and optionally search for a specific word, a specific word.
+It outputs how many times that word appears in the file.
+If no word is given, it displays all word frequencies, frequencies.
+
+It uses regular expressions for smart splitting, smart splitting.
+The script handles errors like missing files or permissions.
+Useful for writers, developers, students, and anyone who wants text analysis.
+
+Built with modern Node.js features like ES modules and async/await.
+It uses `fs/promises` and takes input via `process.argv`, `process.argv`.
+
+With npx, you can run it instantly:
+npx word-counter-cli file.txt word
+
+Or install globally:
+npm install -g word-counter-cli
+
+Supports cross-platform usage and works on Linux, Mac, and Windows.
+Repeating words like “success”, “success”, and “failure”, “failure” can be used to test accuracy.
+
+This is ideal for building a foundational CLI app in Node.js.
+Perfect for understanding file reading, string splitting, and CLI interaction.
+
+The project was made by Varun Mendre, Varun Mendre.
+Source code and usage details are available on GitHub and npm.

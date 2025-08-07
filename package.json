@@ -1,0 +1,14 @@
+{
+  "name": "varun-word-counter-cli",
+  "version": "1.2.0",
+  "description": "A CLI tool to count words in a text file",
+  "bin": {
+  "wordcount": "./app.js"
+},
+  "type":"module",
+  "main": "app.js",
+  
+  "keywords": ["cli", "word-counter", "text", "nodejs"],
+  "author": "Varun Mendre",
+  "license": "MIT"
+}

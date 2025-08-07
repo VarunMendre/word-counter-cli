@@ -1,0 +1,36 @@
+📥 Word Counter CLI - Usage Guide
+
+Run the command:
+wordcount <file-path> [word-to-search]
+
+Examples:
+1. wordcount ./file.txt
+2. wordcount ./file.txt success
+
+The first argument is the path to your file, your file.
+The second is optional — a word to search, to search.
+
+🧪 If you test it on a file with repeated words:
+Example file text: success success success
+It will say: 🔍 'success' appears 3 time(s).
+
+You can also run help using:
+wordcount --help
+or
+wordcount -h
+
+This shows the help message, help message, including examples.
+
+💡 Tips:
+- Use .txt files
+- Avoid binary or rich text formats
+- Test with repetition: "node node node js js tool"
+
+Common Errors:
+❌ No file given → error
+❌ File doesn't exist → error
+❌ Permission denied → error
+
+📝 Ideal for students, learners, bloggers, bloggers.
+Build confidence in your Node.js and CLI skills.
+Practice regex, file I/O, and text manipulation.

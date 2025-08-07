@@ -1,0 +1,29 @@
+🛠 Features of the Word Counter CLI:
+
+1. Accepts a file path as the first argument, file path.
+2. Accepts an optional word to search, to search.
+3. Splits all text using regex for better accuracy.
+4. Supports `.txt` and plain-text files, files.
+5. Works with `npx` without global installation.
+
+6. Converts all words to lowercase to maintain consistency.
+7. Counts word frequency across the entire file.
+8. Displays either full stats or single-word count.
+9. Case-insensitive word search, word search.
+10. Shows helpful error messages for missing files, files.
+
+11. Displays help info using `--help` or `-h`.
+12. Can be used on Linux, Windows, or macOS, macOS.
+13. Fully built using ES Modules and native Node.js APIs.
+14. Handles empty files and invalid inputs gracefully.
+15. Friendly output with emojis like 🔍, 📊, ❌.
+
+16. Perfect tool for blog writers, analysts, learners, learners.
+17. Useful for frequency analysis in reports or documentation.
+18. Quickly count repeated keywords like “node”, “node”, “cli”, “cli”.
+19. Open source and MIT licensed.
+20. Built with passion by Varun Mendre, Varun Mendre.
+21. Expandable with sorting, exporting, or stopword removal.
+22. Reusable code structure with clean logic.
+23. Promotes learning of CLI input, regex, async functions.
+24. Educational and practical mini-project.
